@@ -1,45 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <title>
-        Hürol Aslan GitHub Website
-    </title>
-	
-    <!-- Latest compiled and minified Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Latest compiled Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <link href="common_styles.css" rel="stylesheet"/>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Hürol Aslan</title>
+	<meta name="description" content="Hürol Aslan: programming instructor and developer of HurPsy, desktop apps for designing and running psychology experiments without code." />
+	<link href="profile.css" rel="stylesheet" />
 </head>
-  
-<body>
 
-	<div class="container border border-primary rounded mt-2">
-		<div class="row mt-2 mb-2">
-			<h1>Introduction</h1>
-		</div>
-		<div class="row mt-2 mb-2">
-			I am a programming instructor with a background in engineering and physics.
-			My special interest is in modeling physical and social phenomena,
-			with a strong side interest in business process modeling with Simio.
-		</div>
-		<div class="row mt-2 mb-2">
-			My most important work is a set of Avalonia-based apps
-			which will -hopefully- be used by students and researchers
-			to design computer-based psychology experiments.
-			These apps and the C# library of model classes they use are in
-			<a href="https://github.com/freebelion/HurPsy">HurPsy</a>
-			project, which is hosted here, on GitHub.<br />
-			<b>HurPsy</b> will be made freely available to help non-programmers to design psychology experiments
-			without writing code.
-		</div>
-		
-		<div class="row mt-2 mb-2">
-			For my professional profile, please see my
-			<a href="https://www.linkedin.com/in/h%C3%BCrol-aslan-4ba5ab62/">LinkedIn profile</a>
-		</div>
-	</div>
+<body>
+	<header class="intro">
+		<h1>Hürol Aslan</h1>
+		<p class="tagline">Programming instructor &middot; Desktop app developer &middot; Modeler of physical and social phenomena</p>
+		<p>
+			I teach programming and build software that lets people without a programming background do technical work.
+			My background is in engineering and physics, and I am most interested in modeling: turning a process
+			from physics, psychology or business into a clear model that a program can work with.
+		</p>
+		<nav class="links">
+			<a href="https://hurpsy.github.io">HurPsy project</a>
+			<a href="https://www.linkedin.com/in/h%C3%BCrol-aslan-4ba5ab62/">LinkedIn</a>
+			<a href="https://github.com/freebelion">GitHub</a>
+		</nav>
+	</header>
+
+	<main>
+		<section>
+			<h2>Projects</h2>
+
+			<article class="card">
+				<h3><a href="https://hurpsy.github.io">HurPsy</a></h3>
+				<p>
+					A family of three desktop apps for designing and running computerized psychology experiments without writing code.
+					HurPsyDesign builds experiments from stimuli, screen locations and patterns, HurPsySession checks and runs the sessions
+					made from them, and HurPsyRun shows each step with frame-accurate timing and records the responses.
+				</p>
+				<ul class="tags">
+					<li>C# / .NET</li>
+					<li>Avalonia</li>
+					<li>MVVM</li>
+					<li>MonoGame</li>
+					<li>JSON</li>
+					<li>Headless UI testing</li>
+				</ul>
+			</article>
+
+			<!-- This placeholder card marks where the cards of later projects will go. Copy the HurPsy card above for each new project. -->
+			<article class="card upcoming">
+				<h3>More projects</h3>
+				<p>Tutorials and demonstrations of other planned projects will be linked here.</p>
+			</article>
+		</section>
+
+		<section>
+			<h2>Skills</h2>
+			<!-- Claude drafted this list from the HurPsy code, the old version of this page and the course pages. Please check it, and add or remove items. -->
+			<div class="skills">
+				<div>
+					<h3>Desktop applications</h3>
+					<ul>
+						<li>C# and .NET</li>
+						<li>Avalonia UI with the MVVM pattern</li>
+						<li>MonoGame for full-screen, frame-timed display</li>
+						<li>Themes and English&ndash;Turkish localization</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Software design</h3>
+					<ul>
+						<li>Object models for complex domains</li>
+						<li>JSON serialization of models</li>
+						<li>Communication between processes</li>
+						<li>Headless UI automation and screenshot checks</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Modeling and simulation</h3>
+					<ul>
+						<li>Models of physical and social phenomena</li>
+						<li>Business process simulation with Simio</li>
+						<li>Engineering and physics background</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Web and scripting</h3>
+					<ul>
+						<li>HTML, CSS and Bootstrap</li>
+						<li>Angular</li>
+						<li>PowerShell scripting</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Teaching</h3>
+					<ul>
+						<li>University programming courses</li>
+						<li>Technical drawing with AutoCAD</li>
+						<li>Illustrated tutorial pages and videos</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; Hürol Aslan</p>
+	</footer>
 </body>
 </html>
