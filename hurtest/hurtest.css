@@ -35,6 +35,15 @@
 	margin-top: 0;
 }
 
+/* A hint points out something important to consider, in a lightly tinted box. */
+.step .hint {
+	margin: 0.75rem 0;
+	padding: 0.6rem 0.9rem;
+	border-left: 0.25rem solid var(--accent);
+	border-radius: 0.3rem;
+	background: var(--tag);
+}
+
 /* Screenshots keep their own size and only shrink to fit narrow screens. */
 .step img {
 	display: block;
