@@ -1,0 +1,58 @@
+/* Styles of the HurTest page, on top of the shared profile.css. */
+
+.back {
+	margin: 0 0 1rem;
+}
+
+.note {
+	color: var(--muted);
+	font-size: 0.95rem;
+}
+
+.step {
+	margin-bottom: 2rem;
+}
+
+.step h3 {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin-bottom: 0.25rem;
+}
+
+.num {
+	display: inline-grid;
+	place-items: center;
+	width: 1.8rem;
+	height: 1.8rem;
+	border-radius: 50%;
+	background: var(--accent);
+	color: var(--page);
+	font-size: 0.95rem;
+}
+
+.step p {
+	margin-top: 0;
+}
+
+/* Screenshots keep their own size and only shrink to fit narrow screens. */
+.step img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0.5rem 0;
+	border: 1px solid var(--line);
+	border-radius: 0.4rem;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* The name of a button in the program, drawn like a button within the text. */
+.btn {
+	display: inline-block;
+	padding: 0 0.5rem;
+	border: 1px solid var(--muted);
+	border-radius: 0.3rem;
+	background: var(--card);
+	font-size: 0.9em;
+	white-space: nowrap;
+}

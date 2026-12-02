@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>HurTest &middot; Hürol Aslan</title>
+	<meta name="description" content="HurTest: an app for instructors to build testbanks of questions and make printable tests from them, still in development." />
+	<link href="../profile.css" rel="stylesheet" />
+	<link href="hurtest.css" rel="stylesheet" />
+</head>
+
+<body>
+	<header class="intro">
+		<p class="back"><a href="../">&larr; Hürol Aslan</a></p>
+		<h1>HurTest</h1>
+		<p class="tagline">Testbanks and printable tests for instructors &middot; in development</p>
+		<p>
+			HurTest helps instructors keep their questions in testbanks and make tests from them.
+			Questions are arranged in groups, can be styled and can carry computed values, and each test
+			draws its own selection and order from the testbank. It runs in the browser from a small program
+			on your own computer, so your testbanks stay on your device.
+		</p>
+		<p class="note">This page shows how HurTest works in its current test version. Screens may still change.</p>
+	</header>
+
+	<main>
+		<section>
+			<h2>How it works</h2>
+
+			<article class="step">
+				<h3><span class="num">1</span> Start HurTest</h3>
+				<p>
+					Run <code>HurTest.exe</code>. It opens a console window, and then opens HurTest in your default browser.
+					Keep the console window open while you work. Closing it stops HurTest.
+				</p>
+				<p class="hint">
+					The first time, Windows may show &ldquo;Windows protected your PC&rdquo;, because the program is not signed.
+					Click <span class="btn">More info</span> and then <span class="btn">Run anyway</span>.
+				</p>
+				<img src="images/console-with-local-server.png" width="748" height="147" alt="The HurTest console window saying that HurTest is running and has been opened in the browser" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">2</span> Choose where to keep backups</h3>
+				<p>
+					Your testbanks are kept in your browser, so clearing the browser's data deletes them.
+					When you first start HurTest, it offers to keep a backup in a folder on your computer.
+					Click <span class="btn">Use this folder</span> to accept its own folder,
+					or <span class="btn">Choose another folder…</span> to pick one yourself.
+					From then on, HurTest copies a testbank there every time you save it.
+				</p>
+				<p class="hint">
+					You can change the folder later on the Backup page, where you can also save all your testbanks in one backup file.
+				</p>
+				<img src="images/choosing-backup-folder.png" alt="HurTest offering to keep a backup of the testbanks in a folder" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">3</span> Choose the language</h3>
+				<p>
+					Open the Language page from the menu.
+					HurTest's screens come in English and Turkish. A language file can add another language
+					or change some of the texts. Your testbanks themselves are never translated.
+				</p>
+				<img src="images/interface-language.png" width="1207" height="470" alt="The Language page with English and Türkçe, and buttons to import and export language files" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">4</span> Create or import a testbank</h3>
+				<p>
+					On the Testbanks page, start a new testbank, or import a testbank file that you or a colleague exported.
+				</p>
+				<img src="images/starting-notestbanks.png" width="1206" height="121" alt="The empty Testbanks page with New testbank and Import file buttons" />
+				<img src="images/import-testbank.png" width="271" height="91" alt="Testbank files ending in .hurtest.json, ready to import" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">5</span> Describe the testbank</h3>
+				<p>
+					Give the testbank a title and a description, and choose how many choices a new multiple-choice question starts with.
+				</p>
+				<img src="images/setting-testbank-properties.png" width="921" height="493" alt="The testbank editor with its title, description and number of choices for new questions" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">6</span> Add question groups</h3>
+				<p>
+					Questions live in groups. Each group can have a common set of instructions, a number of questions to draw for each test,
+					and its own multiple-choice, true/false and short answer questions.
+					Give it a name which will help you remember what it is for. Only you see this name.
+				</p>
+				<p class="hint">
+					Groups with the same <em>Set</em> name are alternatives: HurTest picks one of them for each test,
+					the same one in every version. You can change its pick when you make the test.
+				</p>
+				<img src="images/adding-question-group.png" alt="a new question group with instructions, questions per test, and buttons to add questions" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">7</span> Write the group instructions</h3>
+				<p>
+					You can click on the button <span class="btn">+ Add instructions</span> to specify written instructions
+					that will appear above the questions selected from this group.
+				</p>
+				<img src="images/adding-group-instrucions.png" alt="adding group instructions that will appear above the questions from this group" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">8</span> Write the questions</h3>
+				<p>
+					Click <span class="btn">+ Multiple choice</span>, <span class="btn">+ True/False</span>
+					or <span class="btn">+ Short Answer</span> at the bottom of the group.
+					Write each question and its choices with formatting and images.
+					Choices can be fixed in place or shuffled in each test.
+					Tick <em>Correct</em> on the right choice. HurTest reminds you while a question has no correct choice.
+					Click <span class="btn">Done</span> when you finish.
+				</p>
+				<img src="images/adding-question.png" alt="adding a question and applying a style to selected text" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">9</span> You can insert number fields</h3>
+				<p>
+					A number field displays a random value from a range you specify, drawn separately for each version of a test.
+					To insert one, click the <span class="btn">{v}</span> button while editing
+					a question, a choice or a question group's instructions.
+					Then give the field a name and a range in the boxes that open below.
+				</p>
+				<p class="hint">
+					To make a number field always show the same value, check its
+					<span class="btn">Constant</span> box.
+				</p>
+				<img src="images/insert-number-fields.png" alt="Number fields inserted into a group's instructions, with their range settings and Constant checkboxes" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">10</span> You can define constants</h3>
+				<p>
+					If your formulas use the same constant value throughout a testbank,
+					you can define it once for the whole testbank.
+					Open the <em>Constants of the testbank</em> bar below the description,
+					click <span class="btn">+ Constant</span>, and enter its name and value.
+				</p>
+				<p class="hint">
+					A constant defined with the same name in a group or question overrides the testbank constant.
+					For example, a group of simple math questions can use pi = 3: insert a number field
+					with <span class="btn">{v}</span> in the group's instructions, in a sentence such as
+					&ldquo;Take pi as 3&rdquo;, because its value is printed there. Name the field pi,
+					check its <span class="btn">Constant</span> box and set its value to 3.
+				</p>
+				<img src="images/defining-testbank-constants.png" alt="Defining constants at the testbank level" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">11</span> Add formulas with number fields</h3>
+				<p>
+					Click the <span class="btn">{=}</span> button to insert a field that displays the result of a formula.
+					The formula goes where the cursor is, so click there first.
+				</p>
+				<p>
+					In this example, the formula calculates the expected answer to a short answer question,
+					so the correct value for each version appears in the answer key.
+					Click in the <em>Expected answer</em> box before you click <span class="btn">{=}</span>.
+					Otherwise the formula goes into the question text, and the answer is printed on the test.
+				</p>
+				<img src="images/inserting-formulas.png" width="1351" height="392" alt="Inserting a formula for the expected answer" />
+				<p class="hint">
+					You can also use formulas in multiple-choice questions to calculate both the correct and incorrect choices.
+					If you do, click <span class="btn">Check for problems</span> to find out whether two choices can show
+					the same value, which would confuse test takers. When there are too many combinations of values
+					to try them all, HurTest checks a random sample of them.
+				</p>
+			</article>
+
+			<article class="step">
+				<h3><span class="num">12</span> Save after making changes</h3>
+				<p>
+					When you make changes in a testbank, the message <em>Unsaved changes</em> appears at the top of the page.
+					HurTest does not save by itself, so click <span class="btn">Save</span> often to keep your work.
+					The message then changes to <em>All changes saved</em>.
+				</p>
+				<img src="images/save-after-changes.png" width="385" height="53" alt="The top of the testbank editor after saving, with the message All changes saved" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">13</span> Preview the testbank</h3>
+				<p>
+					Click <span class="btn">Preview</span> at the top of the editor to read through all the groups and questions
+					without the editing boxes. Tick <em>Show answers</em> to check the answers as well.
+					Click <span class="btn">Edit</span> to go back and make changes.
+				</p>
+				<p class="hint">
+					Preview shows everything in the order you wrote it. HurTest shuffles the questions and choices
+					that are not marked <em>Fixed</em> when you make a test, so you can write the correct choice first if you like.
+				</p>
+				<img src="images/previewing-testbank.png" width="880" height="738" alt="The preview of a testbank with the correct answers shown" />
+			</article>
+
+			<article class="step">
+				<h3><span class="num">14</span> Make and print a test</h3>
+				<p>
+					Save your changes, then click <span class="btn">Make test</span> at the top of the editor.
+					Choose the number of versions, the paper and the groups to include,
+					and whether to add an answer key after the versions.
+					Then click the <span class="btn">Make test</span> button below these settings to see the test.
+				</p>
+				<img src="images/making-test.png" alt="The Make test page with the number of versions, paper, groups and answer key settings" />
+				<p>
+					Each version has its own order of groups, questions and choices, except for those marked <em>Fixed</em>.
+					If you want a different selection and order, click <span class="btn">Shuffle again</span>.
+				</p>
+				<p>
+					Click <span class="btn">Print…</span> to open the browser's print window,
+					where you can also choose to save the test as a PDF file.
+					HurTest keeps the tests you print under <em>Tests made before</em>,
+					so you can show and print them and their answer keys again.
+				</p>
+				<p class="hint">
+					Tick <em>Show answers</em> to see the correct answers on the screen. They are not printed on the test.
+					The notes above the test give tips for printing.
+				</p>
+				<img src="images/printing-test.png" width="746" height="732" alt="A finished test with its correct answers shown, and the Print button above it" />
+			</article>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; Hürol Aslan</p>
+	</footer>
+</body>
+</html>
